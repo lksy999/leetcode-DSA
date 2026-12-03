@@ -68,11 +68,6 @@ For every problem, I aim to understand:
 4. Time complexity.
 5. Space complexity.
 
-## 🔗 Connect With Me
-
-- GitHub: [k9-Lucky](https://github.com/k9-Lucky)
-- LeetCode: [My LeetCode Profile](https://leetcode.com/)
-
 ---
 
 **Consistency beats intensity. One problem at a time!** 💻🔥
