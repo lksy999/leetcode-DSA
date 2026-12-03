@@ -71,3 +71,15 @@ For every problem, I aim to understand:
 ---
 
 **Consistency beats intensity. One problem at a time!** 💻🔥
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [0035-search-insert-position](https://github.com/lksy999/leetcode-DSA/tree/master/0035-search-insert-position) |
+## Binary Search
+|  |
+| ------- |
+| [0035-search-insert-position](https://github.com/lksy999/leetcode-DSA/tree/master/0035-search-insert-position) |
+<!---LeetCode Topics End-->
