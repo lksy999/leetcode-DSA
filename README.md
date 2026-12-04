@@ -88,10 +88,12 @@ For every problem, I aim to understand:
 ## Two Pointers
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/lksy999/leetcode-DSA/tree/master/0125-valid-palindrome) |
 | [3884-first-matching-character-from-both-ends](https://github.com/lksy999/leetcode-DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## String
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/lksy999/leetcode-DSA/tree/master/0125-valid-palindrome) |
 | [3884-first-matching-character-from-both-ends](https://github.com/lksy999/leetcode-DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Hash Table
 |  |
