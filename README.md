@@ -77,6 +77,7 @@ For every problem, I aim to understand:
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/lksy999/leetcode-DSA/tree/master/0001-two-sum) |
 | [0035-search-insert-position](https://github.com/lksy999/leetcode-DSA/tree/master/0035-search-insert-position) |
 | [0704-binary-search](https://github.com/lksy999/leetcode-DSA/tree/master/0704-binary-search) |
 ## Binary Search
@@ -92,4 +93,8 @@ For every problem, I aim to understand:
 |  |
 | ------- |
 | [3884-first-matching-character-from-both-ends](https://github.com/lksy999/leetcode-DSA/tree/master/3884-first-matching-character-from-both-ends) |
+## Hash Table
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/lksy999/leetcode-DSA/tree/master/0001-two-sum) |
 <!---LeetCode Topics End-->
