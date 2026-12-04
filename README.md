@@ -84,4 +84,12 @@ For every problem, I aim to understand:
 | ------- |
 | [0035-search-insert-position](https://github.com/lksy999/leetcode-DSA/tree/master/0035-search-insert-position) |
 | [0704-binary-search](https://github.com/lksy999/leetcode-DSA/tree/master/0704-binary-search) |
+## Two Pointers
+|  |
+| ------- |
+| [3884-first-matching-character-from-both-ends](https://github.com/lksy999/leetcode-DSA/tree/master/3884-first-matching-character-from-both-ends) |
+## String
+|  |
+| ------- |
+| [3884-first-matching-character-from-both-ends](https://github.com/lksy999/leetcode-DSA/tree/master/3884-first-matching-character-from-both-ends) |
 <!---LeetCode Topics End-->
