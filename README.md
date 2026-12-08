@@ -80,6 +80,7 @@ For every problem, I aim to understand:
 | [0001-two-sum](https://github.com/lksy999/leetcode-DSA/tree/master/0001-two-sum) |
 | [0035-search-insert-position](https://github.com/lksy999/leetcode-DSA/tree/master/0035-search-insert-position) |
 | [0704-binary-search](https://github.com/lksy999/leetcode-DSA/tree/master/0704-binary-search) |
+| [2256-minimum-average-difference](https://github.com/lksy999/leetcode-DSA/tree/master/2256-minimum-average-difference) |
 ## Binary Search
 |  |
 | ------- |
@@ -99,4 +100,8 @@ For every problem, I aim to understand:
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/lksy999/leetcode-DSA/tree/master/0001-two-sum) |
+## Prefix Sum
+|  |
+| ------- |
+| [2256-minimum-average-difference](https://github.com/lksy999/leetcode-DSA/tree/master/2256-minimum-average-difference) |
 <!---LeetCode Topics End-->
